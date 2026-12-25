@@ -25,7 +25,7 @@ export default function Contact() {
   return (
     <section id="contact" className="px-6 py-20 lg:px-8 lg:py-24">
       <div className="mx-auto max-w-6xl">
-        <SectionHeader index="05" label="Contact" note="Let’s talk" />
+        <SectionHeader index="06" label="Contact" note="Let’s talk" />
 
         <RevealHeading
           parts={['Have an agent ', { text: 'in mind?', em: true }]}

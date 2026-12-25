@@ -8,6 +8,7 @@ A single-page, responsive portfolio built with React, Vite, and Tailwind CSS.
 - **Work** — a featured case study (screenshot plus a short "how it works"), then project cards with live-site and code links
 - **Process** — the understand → plan → act → reflect agent loop
 - **About** — bio and a short facts list with the resume download
+- **Journey** — career timeline from MCA to internship to the current role
 - **Skills** — LangChain, LangGraph, and OpenAI
 - **Contact** — email (with copy), resume, LinkedIn, and GitHub
 
@@ -40,7 +41,7 @@ src/
 │   ├── RevealHeading.jsx  # Word-by-word heading reveal
 │   ├── Reveal.jsx         # Scroll-triggered entrance wrapper
 │   └── icons.jsx          # Inline SVG icons
-├── data.js                # All site content: projects, process, skills, facts, agent run
+├── data.js                # All site content: projects, process, journey, skills, facts, agent run
 ├── theme.js               # Theme state, persistence, and circle-reveal transition
 ├── hooks.js               # useInView and the reduced-motion check
 ├── App.jsx                # Page layout
@@ -60,7 +61,8 @@ npm run lint     # Run ESLint
 
 ## Customization
 
-- **Content** — everything lives in `src/data.js`: `projects`, `processSteps`, `skills`, `facts`, `stack`, `contact`, and the scripted hero `agentRun`.
+- **Content** — everything lives in `src/data.js`: `projects`, `processSteps`, `journey`, `skills`, `facts`, `stack`, `contact`, and the scripted hero `agentRun`.
+- **Journey** — each step takes a `period`, `title`, `place`, `text`, and `tags`, oldest first; `current: true` gives the present role the accent dot.
 - **Projects** — each entry takes a `title`, `subtitle`, `features`, `link`, an optional `code` link, and an `image` (a 900×600 screenshot works best). The first project becomes the featured case study when it has `howItWorks` (a list of `{ label, text }` steps); `note` adds a small footnote.
 - **Resume** — replace `src/assets/Amal_Binu_Resume.pdf` (it is imported in `About.jsx` and `Contact.jsx`).
 

@@ -107,7 +107,8 @@ export default function Navbar() {
         inert={!open}
         className={`grid transition-all duration-300 md:hidden ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}
       >
-        <div className="min-h-0 overflow-hidden">
+        {/* Scrolls when the links are taller than the screen, e.g. a small phone held sideways */}
+        <div className="max-h-[calc(100dvh-4rem)] min-h-0 overflow-y-auto [scrollbar-width:none]">
           <ul className="mx-auto max-w-6xl px-6 pb-6 pt-2">
             {[...navLinks, { id: 'contact', label: 'Contact' }].map((link, i) => (
               <li

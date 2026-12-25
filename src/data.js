@@ -6,6 +6,7 @@ export const navLinks = [
   { id: 'work', label: 'Work' },
   { id: 'process', label: 'Process' },
   { id: 'about', label: 'About' },
+  { id: 'journey', label: 'Journey' },
   { id: 'skills', label: 'Skills' },
 ];
 
@@ -93,6 +94,32 @@ export const processSteps = [
     title: 'Reflect',
     description: 'Check the results, recover from errors, and loop back until the goal is actually met.',
     code: 'evaluate(result)',
+  },
+];
+
+// Career timeline, oldest first. `current` marks the present role with the accent dot.
+export const journey = [
+  {
+    period: 'Aug 2024 – May 2026',
+    title: 'Master of Computer Applications (MCA)',
+    place: 'Adi Shankara Institute of Engineering and Technology',
+    text: 'Built Educhain and Movie Sentiment Analysis along the way.',
+    tags: ['Full-stack', 'Machine Learning', 'Blockchain'],
+  },
+  {
+    period: 'Jun 2026 – Dec 2026',
+    title: 'AI Engineer Intern',
+    place: 'NGXP Technologies',
+    text: 'Built RAG pipelines for semantic search and question answering, and designed agent workflows with planning, routing and memory.',
+    tags: ['Python', 'LangChain', 'LangGraph', 'RAG'],
+  },
+  {
+    period: 'Dec 2026 – Present',
+    title: 'Agentic AI Engineer',
+    place: 'NGXP Technologies · Full-time',
+    text: 'Stayed on full-time to build LangGraph agents, RAG pipelines over company documents, and Text-to-SQL that lets people query databases in plain English.',
+    tags: ['LangGraph', 'RAG', 'Text-to-SQL'],
+    current: true,
   },
 ];
 
