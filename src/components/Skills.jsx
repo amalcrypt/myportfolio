@@ -7,7 +7,7 @@ export default function Skills() {
   return (
     <section id="skills" className="px-6 py-20 lg:px-8 lg:py-24">
       <div className="mx-auto max-w-6xl">
-        <SectionHeader index="04" label="Skills" note="What I work with" />
+        <SectionHeader index="05" label="Skills" note="What I work with" />
         <RevealHeading
           parts={['My agentic ', { text: 'toolbox', em: true }, '.']}
           className="mt-10 max-w-3xl text-4xl sm:text-5xl lg:text-6xl lg:tracking-[-0.035em]"
